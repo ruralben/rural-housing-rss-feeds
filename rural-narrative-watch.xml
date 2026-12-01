@@ -6,7 +6,49 @@
 <atom:link href="https://raw.githubusercontent.com/ruralben/rural-housing-rss-feeds/main/rural-narrative-watch.xml" rel="self" type="application/rss+xml"/>
 <description>How public voices frame rural places: new items from Ben Winchester's Rural Narrative Watch.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 24 Nov 2026 01:04:25 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 01:04:41 +0000</lastBuildDate>
+<item>
+<title>[+1] As rural healthcare faces financial pressures, northern MN hospital fights to stay independent</title>
+<link>https://www.mprnews.org/story/2026/11/30/bigfork-valley-hospital-works-to-maintain-rural-healthcare-access-in-northern-minnesota</link>
+<guid isPermaLink="false">rnw-mpr-bigfork-valley-hospital-stays-independent-20261130</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<dc:creator>Kirsti Marohn</dc:creator>
+<category>health care</category>
+<category>local capacity</category>
+<category>newcomers</category>
+<description>&lt;p&gt;Profile of Bigfork Valley Hospital, a publicly owned 20-bed hospital in a town of about 400 that is staying independent, adding specialty services and training its own staff despite Medicaid and workforce pressures. Scores mild asset: real financial risk is named, but the story centers on local agency and a newcomer who chose the place.&lt;/p&gt;&lt;blockquote&gt;“I hope that people realize what a gem this is”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing +1&lt;/b&gt; &amp;middot; MPR News · News media · MN · published 2026-11-30&lt;/p&gt;&lt;p&gt;Tags: health care, local capacity, newcomers&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[-1] Data Centers Need Power – Lower Income, Rural Residents Pay the Price</title>
+<link>https://dailyyonder.com/data-centers-need-power-lower-income-rural-residents-pay-the-price/2026/11/24/</link>
+<guid isPermaLink="false">rnw-daily-yonder-data-centers-need-power-rural-pay-20261124</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<dc:creator>Caitlin Hayes / Cornell Chronicle</dc:creator>
+<category>funding</category>
+<category>economy</category>
+<category>rural vs urban divide</category>
+<description>&lt;p&gt;A Cornell Nature Energy study finds data centers paid 38% of the grid costs tied to their growth in 2025, leaving households, especially rural and low-income ones, with the rest. Scores mild deficit because rural residents appear as cost-bearers, though the researchers also note jobs and call for balance.&lt;/p&gt;&lt;blockquote&gt;“who pays for that expansion and who benefits?”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; The Daily Yonder (Cornell Chronicle) · News media · US · published 2026-11-24&lt;/p&gt;&lt;p&gt;Tags: funding, economy, rural vs urban divide&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[+1] In Crookston, volunteers keep 50-year community Thanksgiving tradition strong</title>
+<link>https://www.mprnews.org/story/2026/11/25/in-crookston-generosity-and-community-keep-a-50-year-thanksgiving-tradition-alive</link>
+<guid isPermaLink="false">rnw-mpr-crookston-thanksgiving-tradition-20261125</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<dc:creator>Tadeo Ruiz Sandoval</dc:creator>
+<category>local capacity</category>
+<category>newcomers</category>
+<description>&lt;p&gt;A free community Thanksgiving meal in Crookston has run for decades, passed from newcomer volunteers to local stewards, and the town now rallies around the organizer after his stroke. Scores mild asset for civic capacity and for newcomers who joined in, with no policy or decline framing.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Framing +1&lt;/b&gt; &amp;middot; MPR News · News media · MN · published 2026-11-25&lt;/p&gt;&lt;p&gt;Tags: local capacity, newcomers&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[-1] Rural Fire Departments are Searching for More Volunteers</title>
+<link>https://dailyyonder.com/rural-fire-departments-are-searching-for-more-volunteers/2026/11/30/</link>
+<guid isPermaLink="false">rnw-daily-yonder-rural-fire-departments-volunteers-20261130</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<dc:creator>Laura Lane / FPI News</dc:creator>
+<category>workforce</category>
+<category>local capacity</category>
+<description>&lt;p&gt;Indiana and other small departments are running recruitment campaigns as volunteers who once dropped work for fire calls disappear and call volume rises. Scores mild deficit as a capacity problem story, softened by a young cadet pipeline.&lt;/p&gt;&lt;blockquote&gt;“Those days are gone”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; The Daily Yonder (Free Press Indiana) · News media · US · published 2026-11-30&lt;/p&gt;&lt;p&gt;Tags: workforce, local capacity&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[+1] Maine's Rural Youth Created a Voter Guide Just for Them</title>
 <link>https://dailyyonder.com/maines-rural-youth-created-a-voter-guide-just-for-them/2026/11/23/</link>
@@ -362,17 +404,6 @@
 <category>politics</category>
 <category>local capacity</category>
 <description>&lt;p&gt;Hermantown&amp;#x27;s council approved a Google data center with a $210 million decommissioning agreement and about $3 million a year in property tax while opponents protest its scale and three pending lawsuits. A split town making its own decision, so neutral.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Framing 0&lt;/b&gt; &amp;middot; MPR News · Local · MN · published 2026-10-31&lt;/p&gt;&lt;p&gt;Tags: economy, politics, local capacity&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[-1] 'I haven't decided yet': Minnesota farmers on why these midterms are so tough</title>
-<link>https://mprnews.org/story/2026/11/02/i-havent-decided-yet-minnesota-farmers-on-why-these-midterms-are-so-tough</link>
-<guid isPermaLink="false">rnw-mpr-mn-farmers-midterms-tough-20261102</guid>
-<pubDate>Fri, 06 Nov 2026 20:00:00 +0000</pubDate>
-<dc:creator>Tadeo Ruiz Sandoval (MPR News), with Minnesota farmers</dc:creator>
-<category>agriculture</category>
-<category>politics</category>
-<category>economy</category>
-<description>&lt;p&gt;Minnesota farmers describe two hard years of trade disruption and higher costs and say they are undecided. Rural Minnesota is treated as its farmers and as a shifting partisan bloc, so mild deficit with ag conflation.&lt;/p&gt;&lt;blockquote&gt;“caught between a rock and a hard place”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; MPR News · News media · MN · published 2026-11-02&lt;/p&gt;&lt;p&gt;Tags: agriculture, politics, economy&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[-1] Trump Administration Delays Awards Slated To Improve Rural America's Health</title>
@@ -1066,40 +1097,6 @@
 <category>health care</category>
 <category>population</category>
 <description>&lt;p&gt;Policy brief (Rydberg, Machler, Lahr, Henning-Smith) from a listening session with Area Agencies on Aging in Minnesota, Ohio, Virginia, Vermont and Washington about homebound rural older adults. Frames rural aging through access challenges and a knowledge gap, while noting a wide variety of existing services. Problem-centred, so -1. Only the summary page was read.&lt;/p&gt;&lt;blockquote&gt;“face a number of challenges accessing care and other resources”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; University of Minnesota Rural Health Research Center · Researcher · MN · published 2026-06-11&lt;/p&gt;&lt;p&gt;Tags: health care, population&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[-1] Sanford to end labor and delivery services in Luverne</title>
-<link>https://www.mprnews.org/story/2026/10/28/sanford-luverne-to-end-labor-and-delivery-services-in-april-2027</link>
-<guid isPermaLink="false">rnw-mpr-sanford-luverne-ends-deliveries-20261028</guid>
-<pubDate>Tue, 03 Nov 2026 13:04:03 +0000</pubDate>
-<dc:creator>Erica Zurek</dc:creator>
-<category>health care</category>
-<category>decline stats</category>
-<description>&lt;p&gt;Sanford will end births at its Luverne hospital in April 2027, sending patients about 30 miles away, while prenatal and emergency care stay. It reports a service loss without claiming the town will die, so it is not a Rumors item.&lt;/p&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; MPR News · News media · MN · published 2026-10-28&lt;/p&gt;&lt;p&gt;Tags: health care, decline stats&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[+1] Rural advocates honored by Center for Rural Affairs</title>
-<link>https://www.cfra.org/news-release/rural-advocates-honored-center-rural-affairs-3</link>
-<guid isPermaLink="false">rnw-depew-cfra-rural-advocates-honored-20261027</guid>
-<pubDate>Tue, 03 Nov 2026 13:04:03 +0000</pubDate>
-<dc:creator>Brian Depew</dc:creator>
-<category>local capacity</category>
-<category>leadership</category>
-<category>economy</category>
-<category>housing</category>
-<description>&lt;p&gt;Center news release in which Depew announces the 2026 rural champion awards: a Central City couple for rural housing and solar work, a Schuyler makerspace founder, a Grand Island coffee-shop entrepreneur, a Scottsbluff family nonprofit, an Iowa watershed organizer and a Nebraska senator who protected microenterprise funding. Depew frames the honorees as laying the foundation for a better rural future; rural shown through local doers, so +1.&lt;/p&gt;&lt;blockquote&gt;“lay the foundation for a better rural future”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing +1&lt;/b&gt; &amp;middot; Center for Rural Affairs · Researcher · US · published 2026-10-27&lt;/p&gt;&lt;p&gt;Tags: local capacity, leadership, economy, housing&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[-1] They Retired Here for a Country Idyll. But Meta Had Other Plans.</title>
-<link>https://newrepublic.com/article/216760/meta-georgia-data-center-water-quality-pollution</link>
-<guid isPermaLink="false">rnw-potts-meta-georgia-data-center-20261019</guid>
-<pubDate>Tue, 03 Nov 2026 13:04:03 +0000</pubDate>
-<dc:creator>Monica Potts</dc:creator>
-<category>place of choice</category>
-<category>newcomers</category>
-<category>politics</category>
-<category>economy</category>
-<description>&lt;p&gt;Potts profiles retirees who moved to rural Mansfield, Georgia for a &amp;#x27;country idyll&amp;#x27; and now blame a Meta data center 400 yards away for ruined well water; they are trapped by a collapsed home value. Rural is a chosen destination, but the piece&amp;#x27;s arc is rural residents bearing the costs of outside corporate development with no local say, so it leans deficit.&lt;/p&gt;&lt;blockquote&gt;“rural areas have been asked to bear the brunt of rapid change”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; The New Republic · Researcher · US · published 2026-10-19&lt;/p&gt;&lt;p&gt;Tags: place of choice, newcomers, politics, economy&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
