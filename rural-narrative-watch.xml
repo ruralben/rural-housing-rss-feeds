@@ -6,7 +6,18 @@
 <atom:link href="https://raw.githubusercontent.com/ruralben/rural-housing-rss-feeds/main/rural-narrative-watch.xml" rel="self" type="application/rss+xml"/>
 <description>How public voices frame rural places: new items from Ben Winchester's Rural Narrative Watch.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 01:03:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:03:34 +0000</lastBuildDate>
+<item>
+<title>[+2] 'The Sardine Club': One of the hottest jazz tickets in Minnesota is in a town of 1,000</title>
+<link>https://www.mprnews.org/story/2026/12/17/the-sardine-club-one-of-the-hottest-jazz-tickets-in-minnesota-is-in-a-town-of-1000</link>
+<guid isPermaLink="false">rnw-sardine-club-carlton-mn-20261217</guid>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+<dc:creator>Alex V. Cipolle</dc:creator>
+<category>place of choice</category>
+<category>local capacity</category>
+<category>economy</category>
+<description>&lt;p&gt;Profile of the Oldenburg House jazz dinner series in Carlton (under 1,000 people), a nonprofit arts effort that sells out and keeps spending local; rural place presented as a draw with talent and civic love of place, so strong asset.&lt;/p&gt;&lt;blockquote&gt;“people take care of each other here”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing +2&lt;/b&gt; &amp;middot; MPR News · News media · MN · published 2026-12-17&lt;/p&gt;&lt;p&gt;Tags: place of choice, local capacity, economy&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[0] After FEMA denied disaster aid, officials reassess New Richland flood damage to appeal</title>
 <link>https://www.mprnews.org/story/2026/12/12/state-to-appeal-fema-denial-for-individual-disaster-aid-in-new-richland</link>
@@ -1080,20 +1091,6 @@
 <category>dying towns</category>
 <category>decline stats</category>
 <description>&lt;p&gt;A feature on small congregations near Pine River and Backus facing shrinking attendance, aging members and a pastor shortage. It names depopulation as a cause and treats closure as likely, but it does not claim the towns die with the churches, and one growing church is a counter-example.&lt;/p&gt;&lt;blockquote&gt;“closing as a when, not if”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing -1&lt;/b&gt; &amp;middot; Pine and Lakes Echo Journal via Post Bulletin · News media · MN · published 2026-11-01&lt;/p&gt;&lt;p&gt;Tags: dying towns, decline stats&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[+2] In Hardwick, Vermont, art, dinner, and disaster response all share the same table</title>
-<link>https://www.brookings.edu/articles/in-hardwick-vermont-art-dinner-and-disaster-response-all-share-the-same-table/</link>
-<guid isPermaLink="false">rnw-pipa-hardwick-civic-standard-20261028</guid>
-<pubDate>Tue, 03 Nov 2026 13:04:03 +0000</pubDate>
-<dc:creator>Anthony F. (Tony) Pipa</dc:creator>
-<category>local capacity</category>
-<category>newcomers</category>
-<category>place of choice</category>
-<category>leadership</category>
-<category>funding</category>
-<category>politics</category>
-<description>&lt;p&gt;Pipa profiles Hardwick (pop. about 3,000) through The Civic Standard, a community cultural center whose theater, suppers and card games built the relationships that let the town mobilize after the 2023 and 2024 floods. Newcomers who meant to stay five years put down roots and now lead; rural agency and civic spirit are the story, with federal disaster bureaucracy as the obstacle, so it scores a strong asset frame.&lt;/p&gt;&lt;blockquote&gt;“The Civic Standard has grown into exactly what Rose had hoped it would be”&lt;/blockquote&gt;&lt;p&gt;&lt;b&gt;Framing +2&lt;/b&gt; &amp;middot; Brookings Institution (Reimagine Rural podcast, with transcript) · Researcher · US · published 2026-10-28&lt;/p&gt;&lt;p&gt;Tags: local capacity, newcomers, place of choice, leadership, funding, politics&lt;/p&gt;&lt;p&gt;&lt;a href="https://claude.ai/artifact/Kac6y7h9dF6Pk1NpF12c4n"&gt;Open Rural Narrative Watch&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
